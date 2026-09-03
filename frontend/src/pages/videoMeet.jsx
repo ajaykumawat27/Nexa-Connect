@@ -11,9 +11,10 @@ import MicOffIcon from "@mui/icons-material/MicOff";
 import ScreenShareIcon from "@mui/icons-material/ScreenShare";
 import StopScreenShareIcon from "@mui/icons-material/StopScreenShare";
 import ChatIcon from "@mui/icons-material/Chat";
+import server from '../environment';
 
 // socket.IO server URL used for signaling and chat communication.
-const server_url = "http://localhost:8000";
+const server_url = server;
 
 // stores active WebRTC peer connections by socket ID.
 var connections = {};
